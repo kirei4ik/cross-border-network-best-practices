@@ -15,3 +15,6 @@ description: Read-only diagnosis of 3x-ui and Xray (3x-ui-best-practices); evide
 5. Если причина установлена, предложи одно минимальное изменение, влияние, резервную копию, проверку и откат. Дождись согласования. После изменения проверь реальный клиентский запрос и состояние остальных сервисов. При неудаче остановись.
 6. Если причина не установлена, сообщи недостающие данные и следующий различающий гипотезы тест. Не переустанавливай систему и не меняй ключи наугад.
 Сверяй конкретные поля, команды и API с установленной версией и официальными источниками https://github.com/MHSanaei/3x-ui и https://github.com/XTLS/Xray-core. Не считай HTTP 200 доказательством успеха API; проверяй тип ответа, статус приложения и фактическое состояние. Не угадывай write endpoints.
+
+## Technical references
+Read `references/api-and-config-reference.md` for field semantics and `references/operations-runbook.md` for layered diagnosis. Treat both as historical reference, not authorization.
